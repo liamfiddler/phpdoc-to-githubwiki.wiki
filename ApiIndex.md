@@ -1,5 +1,5 @@
 API Index
 =========
 
-* [ThingWithAName](ThingWithAName.md)
+* [ThingWithAName](ThingWithAName)
 

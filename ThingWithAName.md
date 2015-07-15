@@ -44,7 +44,7 @@ Sets the name of this object
 
 
 #### Arguments
-* $new_name **string** - &lt;p&gt;The new name for this object&lt;/p&gt;
+* $new_name **string** - The new name for this object
 
 
 
